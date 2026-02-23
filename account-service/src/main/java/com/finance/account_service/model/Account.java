@@ -16,7 +16,8 @@ public class Account {
     @Id
     private String id;
     private String userId;
-
+    private String libelle;
+    private Double amount;
     private LocalDate createdAt;
     private LocalDate updatedAt;
     private LocalDate deletedAt;
